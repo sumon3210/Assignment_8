@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "title": "Mastering React 19 & Vite",
+    "instructor": "Sarah Drasner",
+    "duration": "12 weeks",
+    "rating": 4.9,
+    "level": "Intermediate",
+    "description": "Learn the latest features of React 19, including server components, actions, and the new Vite build system. Build high-performance web applications from scratch.",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=800&auto=format&fit=crop",
+    "category": "Web Development",
+    "curriculum": [
+      "Introduction to React 19",
+      "Vite Configuration",
+      "Advanced Hooks & State Management",
+      "Performance Optimization",
+      "Final Project: Dashboards"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "UI/UX Design Masterclass",
+    "instructor": "Gary Simon",
+    "duration": "8 weeks",
+    "rating": 4.8,
+    "level": "Beginner",
+    "description": "Master Figma and the principles of design. Learn how to create stunning user interfaces and intuitive user experiences that users love.",
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop",
+    "category": "UI/UX Design",
+    "curriculum": [
+      "Design Principles",
+      "Figma Fundamentals",
+      "Mobile First Design",
+      "Prototyping & Handoff",
+      "Portfolio Building"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Digital Marketing Strategy",
+    "instructor": "Neil Patel",
+    "duration": "6 weeks",
+    "rating": 4.7,
+    "level": "Beginner",
+    "description": "Unlock the secrets of SEO, SEM, and social media marketing. Grow your brand or business with data-driven marketing strategies.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",
+    "category": "Digital Marketing",
+    "curriculum": [
+      "The Modern Marketing Landscape",
+      "SEO Deep Dive",
+      "Content Strategy",
+      "Social Media Ads",
+      "Analytics & Reporting"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Professional Graphic Design",
+    "instructor": "Aaron Draplin",
+    "duration": "10 weeks",
+    "rating": 4.9,
+    "level": "All Levels",
+    "description": "A comprehensive journey through logo design, typography, and visual communication using Adobe Creative Cloud.",
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop",
+    "category": "Graphic Design",
+    "curriculum": [
+      "Logo Anatomy",
+      "Color Theory",
+      "Typography in Design",
+      "Brand Identity Systems",
+      "Client Presentation"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Data Science with Python",
+    "instructor": "Andrew Ng",
+    "duration": "14 weeks",
+    "rating": 5.0,
+    "level": "Advanced",
+    "description": "Dive deep into data analysis, machine learning, and statistical modeling using Python, Pandas, and Scikit-Learn.",
+    "image": "https://images.unsplash.com/photo-1527474305487-b87b222841cc?q=80&w=800&auto=format&fit=crop",
+    "category": "Data Science",
+    "curriculum": [
+      "Python for Data Analysis",
+      "Data Visualisation with Seaborn",
+      "Machine Learning Algorithms",
+      "Neural Networks Basics",
+      "Real-world Case Studies"
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Advanced Node.js Architecture",
+    "instructor": "Kent C. Dodds",
+    "duration": "9 weeks",
+    "rating": 4.6,
+    "level": "Advanced",
+    "description": "Learn to scale backend systems using Node.js, Express, and microservices architecture with a focus on security and performance.",
+    "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=800&auto=format&fit=crop",
+    "category": "Web Development",
+    "curriculum": [
+      "Node.js Event Loop",
+      "Service Architecture",
+      "Database Optimization",
+      "Auth & Security Patterns",
+      "CI/CD for Node.js"
+    ]
+  }
+]
