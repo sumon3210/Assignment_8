@@ -32,7 +32,6 @@ export default function Footer() {
               <li><Link to="/" className="hover:text-primary transition-colors">Home</Link></li>
               <li><Link to="/courses" className="hover:text-primary transition-colors">Courses</Link></li>
               <li><a href="#" className="hover:text-primary transition-colors">Instructors</a></li>
-              <li><a href="#" className="hover:text-primary transition-colors">Certifications</a></li>
             </ul>
           </div>
 
