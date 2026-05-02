@@ -2,7 +2,6 @@
 
 SkillSphere is a modern, full-stack online learning platform designed to provide a seamless educational experience. It features high-quality courses across various tech disciplines, secure authentication, and a personalized user dashboard.
 
-**Live URL:** [https://ais-pre-fkl62cqaankfuortgtanum-373546608914.asia-southeast1.run.app](https://ais-pre-fkl62cqaankfuortgtanum-373546608914.asia-southeast1.run.app)
 
 ## 🌟 Features
 
