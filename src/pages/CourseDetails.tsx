@@ -144,8 +144,9 @@ export default function CourseDetails() {
                 <div className="space-y-4">
                    <p className="text-sm font-bold uppercase tracking-wider text-base-content/40">This course includes:</p>
                    <ul className="space-y-3">
-                      <li className="flex items-center gap-3 text-sm"><PlayCircle size={16} className="text-primary" /> 18.5 hours on-demand video</li>
+                      <li className="flex items-center gap-3 text-sm"><PlayCircle size={16} className="text-primary" /> lifetime video access</li>
                       <li className="flex items-center gap-3 text-sm"><CheckCircle2 size={16} className="text-primary" /> Full lifetime access</li>
+                      <li className="flex items-center gap-3 text-sm"><CheckCircle2 size={16} className="text-primary" /> 24-hour support</li>
                       <li className="flex items-center gap-3 text-sm"><User size={16} className="text-primary" /> Access on mobile and TV</li>
                       <li className="flex items-center gap-3 text-sm"><Star size={16} className="text-primary" /> Certificate of completion</li>
                    </ul>
