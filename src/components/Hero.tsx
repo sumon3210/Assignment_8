@@ -20,7 +20,7 @@ export default function Hero() {
       title: "Design the Future of Tech 🎨",
       subtitle: "UI/UX Mastery Awaits",
       description: "Master industry-standard tools like Figma and Adobe Creative Cloud with guidance from top creative directors.",
-      image: "https://images.unsplash.com/photo-1542744094-24638eff58bb?q=80&w=2000&auto=format&fit=crop",
+      image: "https://img.freepik.com/premium-vector/flat-isometric-illustration-web-developer-working-computer-setup_1272652-317.jpg?semt=ais_hybrid&w=740&q=80",
       color: "from-purple-600/20"
     }
   ];
